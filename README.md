@@ -6,7 +6,6 @@
 </p>
 
 <p align="center">
-  <a href="https://huggingface.co/Yera1529"><img src="https://img.shields.io/badge/🤗%20Hugging%20Face-Yera1529-yellow"></a>
   <a href="mailto:yerassylfc@gmail.com"><img src="https://img.shields.io/badge/Email-contact-blue?logo=gmail&logoColor=white"></a>
   <img src="https://komarev.com/ghpvc/?username=Nurassyl-labs&label=Profile%20views&color=blueviolet&style=flat">
 </p>
@@ -39,7 +38,6 @@ A from-scratch 3D warehouse simulator (rendered headlessly with OpenCV) where a 
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white">
   <img src="https://img.shields.io/badge/OpenCV-5C3EE8?logo=opencv&logoColor=white">
   <img src="https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white">
-  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?logo=huggingface&logoColor=black">
   <img src="https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white">
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black">
   <img src="https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white">
